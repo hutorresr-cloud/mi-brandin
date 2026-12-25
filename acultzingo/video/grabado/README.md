@@ -25,3 +25,12 @@ Motor del video animado como teatro de papel. Cada cuadro depende solo del tiemp
 | Ruta de Maltrata «muy difícil», aunque practicable para carruajes | Niox, *Expédition du Mexique*, 1874 |
 | «Verdaderas Termópilas, donde un puñado de valientes debería detener a un ejército» | Blanchot, *Mémoires: l'intervention française au Mexique* |
 | Subida de unos 680 m en unos 8 km | Modelo de relieve actual; coincide con Niox |
+
+## Retratos
+
+| Persona | Origen |
+|---|---|
+| Ignacio Zaragoza | *México a través de los siglos*, t. V, lámina a página completa. Internet Archive, `mexicotravsdeloss05riva`, imagen 557 |
+| Porfirio Díaz, en 1887 | Mismo tomo, imagen 741 |
+
+El tomo no trae retrato de Arteaga ni de Lorencez. Por eso aparecen solo en escenas ilustradas.
