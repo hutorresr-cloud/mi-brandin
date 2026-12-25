@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mapa de Acultzingo</title>
+<meta name="claude:search" content="Mapa conceptual interactivo del municipio de Acultzingo, Veracruz. Se toca un tema (territorio, historia, población, gobierno, cultura y otros) para desplegar sus conceptos, y cada concepto abre una explicación con cifras, gráficas y fuentes. Incluye buscador e índice. Fondo de montañas en azul verdoso con acentos coral; mapa mental, enciclopedia municipal.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Sansita:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#0e5566,#08303b);--m1:light-dark(#1b6b7c,#0d3f4c);--m2:light-dark(#0b4656,#072833);--m3:light-dark(#073542,#051d26);--bg:light-dark(#fff,#071a21);--ink:light-dark(#0b2a33,#e8f3f5);--soft:light-dark(#e3f0f2,#103440);--mut:light-dark(#46626b,#a3bfc7);--hot:light-dark(#c8401f,#ff8a68);--link:light-dark(#0e5566,#8fd4e2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sansita,Georgia,serif;line-height:1.05;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #ff8a68;outline-offset:2px}
+header,main,.idx,footer{padding-inline:max(16px,calc((100vw - 1240px)/2))}
+.top{background:var(--sky);color:#fff;position:relative;overflow:hidden}
+.top>svg{position:absolute;inset:auto 0 0;width:100%;height:72%}
+header{position:relative;display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;padding-block:24px 8px}
+h1{font-size:clamp(32px,5vw,48px)}header p{margin:6px 0 0;max-width:46ch}
+.find{position:relative;flex:0 1 320px}.find label{display:block;font-weight:700}
+.find input{width:100%;height:44px;border:0;border-radius:8px;padding:0 14px;background:#fff;color:#0b2a33;font-size:17px}
+#hits{position:absolute;z-index:5;inset:100% 0 auto;margin:4px 0 0;padding:4px;list-style:none;background:#fff;color:#0b2a33;border-radius:8px;box-shadow:0 8px 24px #0006;max-height:300px;overflow:auto}
+#hits:empty{display:none}#hits button{display:block;width:100%;min-height:44px;text-align:left;border:0;background:none;padding:6px 10px;border-radius:6px}#hits button:hover{background:#e3f0f2}#hits small{display:block;font-size:14px;color:#46626b}
+main{position:relative;display:grid;gap:20px;padding-block:8px 32px}
+#map{position:relative;height:520px}#map svg{position:absolute;inset:0;width:100%;height:100%}
+#map button{position:absolute;transform:translate(-50%,-50%);border:0;border-radius:12px;min-height:50px;padding:7px 10px;font-weight:700;line-height:1.12;background:#fff;color:#0b2a33;box-shadow:0 3px 0 #04202a80;overflow-wrap:break-word}
+#map button:hover{background:#ffe4db}#map button[aria-pressed=true]{background:#ffb39c}
+#map .hub{border-radius:50%;aspect-ratio:1;padding:6px;background:#c8401f;color:#fff;font-family:Sansita,Georgia,serif;font-size:clamp(15px,2vw,22px)}#map .hub:hover{background:#a93315}
+#map .hub small{display:block;font:500 14px/1.1 "Alegreya Sans",sans-serif;margin-top:4px}
+#card{background:var(--bg);color:var(--ink);border-radius:14px;padding:24px;scroll-margin:12px;align-self:center}
+#card h2{font-size:clamp(26px,3vw,34px)}#card p{margin:12px 0;max-width:65ch}.path{color:var(--mut);margin:0 0 6px!important}
+.k{display:flex;flex-wrap:wrap;gap:12px 28px;margin:16px 0}.k b{display:block;font:700 30px/1.05 Sansita,Georgia,serif;color:var(--hot)}.k span{font-size:15px;color:var(--mut)}
+.b{display:grid;gap:9px;margin:16px 0}.b div{display:grid;grid-template-columns:1fr auto;gap:2px 10px}.b i{grid-column:1/-1;height:10px;border-radius:0 5px 5px 0;background:var(--link)}.b b{font-variant-numeric:tabular-nums}
+dl{margin:16px 0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:6px 18px}dt{font-weight:700;max-width:16ch}dd{margin:0}
+.st{background:var(--soft);border-radius:8px;padding:9px 12px;font-size:15.5px}
+.src{font-size:15px;margin:14px 0 0;padding:0;list-style:none}.src li{margin:5px 0}.src a,footer a{color:var(--link);overflow-wrap:anywhere}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.nav button{min-height:44px;border:0;border-radius:8px;padding:0 16px;background:var(--soft);font-weight:700}.nav .go{background:#c8401f;color:#fff}
+.idx{padding-block:44px}.idx>h2{font-size:32px}.idx>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:28px 24px;margin-top:22px}
+.idx h3{font-size:21px;margin-bottom:4px}.idx button{display:block;min-height:36px;width:100%;text-align:left;border:0;background:none;padding:4px 0;color:var(--link)}.idx button:hover{text-decoration:underline}
+footer{background:var(--soft);padding-block:24px}footer p{max-width:75ch;margin:0}
+@media(pointer:coarse){.idx button{min-height:44px}}
+@media(min-width:980px){main{grid-template-columns:1.25fr 1fr;gap:32px}#map{height:600px}#card{max-height:600px;overflow:auto}}
+@media(max-width:520px){#map{height:470px;margin-inline:-6px}#map button{font-size:15px;padding:6px}#card{padding:18px}}
+@media(prefers-reduced-motion:no-preference){#map button{transition:background .15s}#map .n{animation:a .28s ease-out}@keyframes a{from{opacity:0;transform:translate(-50%,-50%) scale(.85)}}}
+</style></head><body>
+<div class="top">
+<svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="var(--m1)" d="M0 190C80 150 130 70 210 90s90 90 170 60S520 10 610 30s110 120 190 100 120-90 210-70 120 80 190 60V400H0z"/><path fill="var(--m2)" d="M0 270c90-10 150-90 240-70s130 80 230 50 150-110 250-80 140 100 240 70 160-70 240-40v200H0z"/><path fill="var(--m3)" d="M0 350c140-50 260-60 400-20s260 30 400-10 280-40 400 10v70H0z"/></svg>
+<header><div><h1>Mapa de Acultzingo</h1><p>Toque un tema para desplegarlo y después un concepto para leer su explicación.</p></div>
+<div class="find"><label for="q">Buscar</label><input id="q" type="search" autocomplete="off" placeholder="Ej. náhuatl, 1862, sismo"><ul id="hits"></ul></div></header>
+<main><nav id="map" aria-label="Mapa conceptual"></nav><article id="card" aria-live="polite" tabindex="-1"></article></main>
+</div>
+<section class="idx"><h2>Todos los temas</h2><div id="all"></div></section>
+<footer><p>Información reunida al <span id="corte"></span>. Primera versión para revisión: los datos se tomaron de extractos de las fuentes citadas y están por cotejarse con los documentos originales.</p></footer>
+<script>{
+const D=/*DATOS*/;
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const E={coincide:'Varias fuentes coinciden en lo esencial.',una:'Dato sustentado en una sola fuente o en fuentes no independientes. Conviene confirmarlo.',difiere:'Las fuentes difieren. Se muestran las versiones encontradas.',antiguo:'Dato histórico. Falta incorporar una medición reciente.'};
+let T=null,C=null,drawn='';
+const btn=(h,l,c='')=>`<button type="button" data-h="${h}" class="${c}">${esc(l)}</button>`;
+function map(){
+ const m=$('map'),W=m.clientWidth,H=m.clientHeight,it=T?T.c:D.temas,hub=Math.min(150,Math.max(94,W*.23)),w=Math.min(172,(W-hub)/2-10),key=T?T.id:'',L=Math.ceil(it.length/2);
+ let s='',b='';
+ it.forEach((x,i)=>{
+  const left=i<L,n=left?L:it.length-L,j=left?i:i-L,y=n<2?H/2:H*(.09+.82*(n==2?.2+.6*j:j/(n-1))),dy=(y-H/2)/(H/2);
+  const reach=Math.min(W/2-w/2-2,300)*(W>560?1-.22*dy*dy:1),X=W/2+(left?-1:1)*reach;
+  s+=`<path d="M${W/2} ${H/2}C${(W/2+X)/2} ${H/2} ${(W/2+X)/2} ${y} ${X} ${y}" fill="none" stroke="#ffb39c" stroke-width="3"/>`;
+  b+=`<button type="button" class="${drawn===key?'':'n'}" style="left:${X}px;top:${y}px;width:${w}px" data-h="${T?T.id+'-'+x.id:x.id}" aria-pressed="${x===C}">${esc(x.n)}</button>`});
+ const f=document.activeElement?.closest?.('#map')&&document.activeElement.dataset.h;
+ m.innerHTML=`<svg aria-hidden="true">${s}</svg>${b}<button type="button" class="hub" style="left:50%;top:50%;width:${hub}px" data-h="inicio">${esc(T?T.n:'Acultzingo')}${T?'<small>Volver al inicio</small>':''}</button>`;
+ if(f!==undefined&&f!==false&&f!==null)(m.querySelector(`[data-h="${f}"]`)||m.querySelector('.hub')).focus({preventScroll:true});
+ drawn=key}
+function card(){
+ let h;
+ if(C){const i=T.c.indexOf(C),nx=T.c[i+1];
+  h=`<p class="path">${esc(T.n)}</p><h2>${esc(C.n)}</h2><p>${esc(C.t)}</p>`
+  +(C.k?`<div class="k">${C.k.map(k=>`<div><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('')}</div>`:'')
+  +(C.b?`<div class="b">${C.b.map(k=>`<div><span>${esc(k[0])}</span><b>${esc(k[2])}</b><i style="width:${+k[1]}%"></i></div>`).join('')}</div>`:'')
+  +(C.nota?`<p>${esc(C.nota)}</p>`:'')
+  +(C.l?`<dl>${C.l.map(k=>`<dt>${esc(k[0])}</dt><dd>${esc(k[1])}</dd>`).join('')}</dl>`:'')
+  +`<p class="st">${E[C.e]}</p><ul class="src" aria-label="Fuentes">${C.f.map(f=>`<li><a href="${esc(D.fuentes[f][1])}" target="_blank" rel="noopener">${esc(D.fuentes[f][0])}</a></li>`).join('')}</ul>`
+  +`<div class="nav">${nx?btn(T.id+'-'+nx.id,'Siguiente: '+nx.n,'go'):btn('inicio','Elegir otro tema','go')}</div>`}
+ else if(T)h=`<h2>${esc(T.n)}</h2><p>${esc(T.r)}</p><div class="nav">${T.c.map(c=>btn(T.id+'-'+c.id,c.n)).join('')}</div>`;
+ else h=`<h2>El paso entre el Golfo y el Altiplano</h2><p>Municipio serrano de Veracruz, en el límite con Puebla. Por sus Cumbres han pasado ejércitos, comerciantes y peregrinos.</p><div class="k"><div><b>23,100</b><span>habitantes, 2020</span></div><div><b>167 km²</b><span>de superficie</span></div><div><b>1862</b><span>batalla de las Cumbres</span></div></div><div class="nav">${btn('historia','Empezar por la historia','go')}</div>`;
+ $('card').innerHTML=h;$('card').scrollTop=0}
+function route(user){
+ const p=location.hash.slice(1).split('-');T=D.temas.find(t=>t.id===p[0])||null;C=T&&T.c.find(c=>c.id===p[1])||null;
+ map();card();
+ if(user&&innerWidth<980)(C?$('card'):$('map')).scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const all=D.temas.flatMap(t=>t.c.map(c=>({h:t.id+'-'+c.id,n:c.n,t:t.n,s:norm([t.n,c.n,c.t,...(c.l||[]).flat(),...(c.k||[]).flat(),...(c.b||[]).flat()].join(' '))})));
+function hits(){const q=norm($('q').value.trim());$('hits').innerHTML=q.length<2?'':(all.filter(a=>q.split(/\s+/).every(w=>a.s.includes(w))).slice(0,8).map(a=>`<li><button type="button" data-h="${a.h}">${esc(a.n)}<small>${esc(a.t)}</small></button></li>`).join('')||'<li style="padding:10px">Sin resultados. Pruebe con otra palabra.</li>')}
+$('all').innerHTML=D.temas.map(t=>`<div><h3>${esc(t.n)}</h3>${t.c.map(c=>btn(t.id+'-'+c.id,c.n)).join('')}</div>`).join('');
+$('corte').textContent=D.corte;
+document.addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b){const h=b.dataset.h;$('q').value='';hits();if(location.hash.slice(1)===h)route(true);else location.hash=h}else if(!e.target.closest('.find'))$('hits').innerHTML=''});
+$('q').addEventListener('input',hits);$('q').addEventListener('focus',hits);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('hits').innerHTML=''});
+addEventListener('hashchange',()=>route(true));
+const ro=new ResizeObserver(map);ro.observe($('map'));
+window.claude?.hot?.snapshot?.(()=>({q:$('q').value}));window.claude?.hot?.ready?.(d=>{if(d?.q)$('q').value=d.q});
+route(false)}
+</script></body></html>
