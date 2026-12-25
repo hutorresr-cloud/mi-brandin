@@ -4,15 +4,15 @@ Servicios y comercio ocupan a casi la mitad; el maíz domina el campo y la avicu
 
 ## Agricultura
 
-En 2019 se sembraron 2,747 hectáreas, con un valor de producción de 37.6 millones de pesos. El maíz ocupa dos tercios de la superficie.
+En 2023 se sembraron 3,524 hectáreas, con un valor de producción de 56.1 millones de pesos. El maíz ocupa casi dos tercios de la superficie.
 
-- **2,747 ha**: sembradas en 2019
-- **37.6 mdp**: valor de la producción
-- Maíz grano: **1,790 ha**
-- Frijol: **719 ha**
-- Tomate verde: **83 ha**
+- **3,524 ha**: sembradas en 2023
+- **56.1 mdp**: valor de la producción
+- Maíz grano: **2,236 ha**
+- Frijol: **739 ha**
+- Tomate verde: **82 ha**
 
-*Dato oficial cotejado con el documento original.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf)
+*Dato oficial cotejado con el documento original.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2024: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2024/11/Acultzingo_CM_2024_Ver.2.pdf)
 
 ## Ganadería y avicultura
 

@@ -1,0 +1,39 @@
+﻿clave,comunidad,habitantes,grado_rezago_social,agua_carencia,agua_total,dren_carencia,dren_total,luz_carencia,luz_total,piso_carencia,piso_total,leer_carencia,leer_total,salud_carencia,salud_total,esc_carencia,esc_total
+0001,Acultzingo,7773,Bajo,181,1909,137,1909,34,1909,180,1909,387,5527,2818,7773,135,491
+0002,Acatla,1252,Medio,3,305,19,305,3,305,81,305,80,856,419,1252,54,82
+0003,Aguachinola,910,Bajo,8,250,6,250,5,250,19,250,42,651,226,910,20,39
+0004,El Ahuitzique,137,Alto,37,39,15,39,1,39,25,39,10,93,108,137,9,9
+0005,Atitla (Barrio de Guadalupe),236,Muy alto,65,65,50,65,0,65,28,65,61,143,152,236,8,10
+0006,Coatepec de Arriba,135,Muy alto,31,31,24,31,1,31,24,31,29,78,46,135,6,6
+0007,Coxolitla de Abajo,1093,Medio,21,295,124,295,2,295,68,295,149,784,531,1093,46,58
+0008,Coxolitla de Arriba,753,Muy alto,162,167,167,167,0,167,81,167,160,487,283,753,51,55
+0009,Cumbres de Acultzingo,137,Medio,3,41,9,41,3,41,8,41,5,90,51,137,2,14
+0010,Ojo de Agua de Abajo (La Mesa),259,Alto,16,60,26,60,4,60,25,60,27,173,27,259,17,20
+0011,Ojo de Agua de Arriba,99,Alto,29,31,16,31,0,31,16,31,17,63,19,99,5,7
+0012,El Potrero,1489,Alto,359,393,306,393,2,393,133,393,135,1013,499,1489,76,106
+0013,Próspero Pineda,803,Bajo,4,225,13,225,3,225,12,225,43,570,453,803,16,44
+0014,Puente de Guadalupe,967,Bajo,3,261,3,261,1,261,28,261,50,704,511,967,25,63
+0015,Sierra de Agua,1102,Bajo,8,301,18,301,3,301,29,301,42,778,468,1102,12,59
+0016,El Sumidero,49,Medio,0,12,1,12,0,12,0,12,8,32,28,49,5,5
+0017,Tecamalucan,2173,Bajo,6,604,13,604,0,604,30,604,66,1586,745,2173,19,116
+0018,Vaquería,275,Medio,4,74,7,74,0,74,6,74,27,192,145,275,10,23
+0019,Vista Hermosa,413,Alto,109,113,12,113,0,113,18,113,47,282,67,413,19,34
+0020,Fernando López Arias,8,sin dato,,,,,,,,,,,,,,
+0022,Linda Vista,256,Bajo,3,62,2,62,0,62,1,62,21,180,74,256,6,11
+0023,Pinotla,194,Alto,15,53,53,53,0,53,21,53,25,125,21,194,8,12
+0024,Coatepec de Abajo (Rincón Lobo),622,Alto,99,168,156,168,3,168,46,168,118,423,119,622,26,28
+0026,Puerto del Aire,102,Medio,0,30,3,30,0,30,2,30,4,75,16,102,2,7
+0027,Rincón Rastrojo,10,Muy alto,4,4,2,4,0,4,3,4,5,9,4,10,,
+0028,San Isidro,103,Medio,22,22,1,22,0,22,1,22,4,67,26,103,6,11
+0029,Ejido la Cuesta (San José Chico),421,Bajo,2,117,15,117,0,117,8,117,35,303,103,421,14,32
+0035,Tlapextitla,403,Alto,109,109,50,109,0,109,32,109,40,273,127,403,23,30
+0036,Colonia la Cuesta,34,Bajo,1,11,0,11,0,11,2,11,0,27,26,34,0,2
+0038,Colonia la Unión,88,Bajo,0,25,0,25,0,25,2,25,5,62,35,88,0,1
+0039,Comunidad la Jarochita,57,Alto,14,15,2,15,2,15,1,15,6,35,16,57,3,3
+0040,Macualtzingo,209,Medio,2,50,4,50,2,50,13,50,12,130,61,209,7,15
+0041,Paraje,30,Medio,4,7,0,7,0,7,0,7,1,14,21,30,,
+0042,Tepetiopa,9,sin dato,,,,,,,,,,,,,,
+0043,Barrio de Guadalupe,120,Medio,0,34,1,34,0,34,5,34,11,94,31,120,2,6
+0045,Ejido Tecamalucan,207,Bajo,2,56,1,56,0,56,4,56,9,139,90,207,2,6
+0046,Ixtacahuatla,152,Muy alto,32,32,19,32,3,32,21,32,33,83,117,152,8,9
+0047,Xoxitiotla,20,Muy alto,7,7,5,7,7,7,4,7,6,17,4,20,,

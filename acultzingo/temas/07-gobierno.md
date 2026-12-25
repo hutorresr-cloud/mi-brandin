@@ -40,21 +40,48 @@ Relación de quienes han ocupado el cargo desde 1988.
 
 ## Distritos electorales
 
-A nivel federal pertenece al distrito 18, con cabecera en Zongolica, un distrito indígena de 25 municipios según la distritación de 2023. A nivel local, el cuadernillo estatal de 2021 lo ubica en el distrito 21, con cabecera en Camerino Z. Mendoza. Falta confirmar si este último sigue vigente.
+A nivel federal pertenece al distrito 18, con cabecera en Zongolica, un distrito indígena de 25 municipios según la distritación de 2023. A nivel local corresponde al distrito 21, con cabecera en Camerino Z. Mendoza, según el cuadernillo estatal de 2024.
 
 - **18**: distrito federal, Zongolica
 - **21**: distrito local, Camerino Z. Mendoza
 
-*Varias fuentes coinciden.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf); [Al Calor Político, nueva distritación electoral de Veracruz (2023)](https://www.alcalorpolitico.com/informacion/establecen-nueva-distritacion-electoral-para-el-estado-de-veracruz-381171.html); [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo)
+*Varias fuentes coinciden.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2024: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2024/11/Acultzingo_CM_2024_Ver.2.pdf); [Al Calor Político, nueva distritación electoral de Veracruz (2023)](https://www.alcalorpolitico.com/informacion/establecen-nueva-distritacion-electoral-para-el-estado-de-veracruz-381171.html); [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo)
 
 ## Finanzas públicas
 
-La Ley de Ingresos 2020 estimó 73.9 millones de pesos. Más de dos tercios eran aportaciones federales y estatales; los impuestos propios sumaban cerca de un millón.
+Los ingresos municipales pasaron de 70.6 a 115.7 millones de pesos entre 2019 y 2023. La mayor parte son aportaciones y participaciones; los impuestos propios sumaron 1.5 millones en 2023, dos tercios por predial.
 
-- Aportaciones: **50.6 mdp**
-- Participaciones: **18.5 mdp**
-- Impuestos: **1.0 mdp**
+- 2019: **70.6 mdp**
+- 2020: **77.0 mdp**
+- 2021: **78.1 mdp**
+- 2022: **94.8 mdp**
+- 2023: **115.7 mdp**
 
-En 2019 se destinaron 36.8 millones a inversión pública, el 52 % del gasto.
+Para 2026 la Gaceta Oficial asigna 48,741,652 pesos de FAISMUN, para infraestructura social, y 24,001,119 pesos de FORTAMUN.
 
-*Dato oficial cotejado con el documento original.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf)
+*Dato oficial cotejado con el documento original.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2024: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2024/11/Acultzingo_CM_2024_Ver.2.pdf); [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf); [Gaceta Oficial de Veracruz, núm. ext. 044, distribución del FAISMUN 2026](https://www.veracruz.gob.mx/finanzas/wp-content/uploads/sites/2/2026/02/FAISMUN-Gac2026-044-Viernes-30-TOMO-II-Ext.pdf); [Gaceta Oficial de Veracruz, núm. ext. 040, distribución del FORTAMUN 2026](https://www.veracruz.gob.mx/finanzas/wp-content/uploads/sites/2/2026/02/FORTAMUN-Gac2026-040-Miercoles-28-TOMO-II.pdf)
+
+## Fondo de infraestructura social
+
+El FAISMUN paga obras que reducen la pobreza y el rezago social. En 2026 corresponden a Acultzingo 48.7 millones de pesos. Los lineamientos federales marcan preferencia por agua, alcantarillado y drenaje, y prioridad para localidades de alto rezago, indígenas y aún no beneficiadas.
+
+- **48.7 mdp**: asignados en 2026
+- **30 %**: preferente para agua y drenaje
+- **60 %**: máximo en obras complementarias
+
+*Dato oficial cotejado con el documento original.* Fuentes: [Gaceta Oficial de Veracruz, núm. ext. 044, distribución del FAISMUN 2026](https://www.veracruz.gob.mx/finanzas/wp-content/uploads/sites/2/2026/02/FAISMUN-Gac2026-044-Viernes-30-TOMO-II-Ext.pdf); [Secretaría de Bienestar, Lineamientos del FAIS 2026 (DOF, 24 de febrero de 2026)](https://www.gob.mx/cms/uploads/attachment/file/1059014/LIN_FAIS_2026.pdf)
+
+## Plan Municipal 2026-2029
+
+El plan vigente organiza el trabajo en seis ejes e incluye programas anuales de las áreas. Estima en 38 % las pérdidas de agua en la red, en 22 % las luminarias fuera de servicio y en 55 % las vialidades sin superficie óptima.
+
+- Eje 1: Bienestar social y desarrollo humano
+- Eje 2: Desarrollo económico y productividad rural
+- Eje 3: Infraestructura y ordenamiento
+- Eje 4: Seguridad pública y gobernanza
+- Eje 5: Medio ambiente y sustentabilidad
+- Eje 6: Identidad cultural y desarrollo comunitario
+
+Los porcentajes son diagnósticos del propio plan.
+
+*Una sola fuente; por confirmar.* Fuentes: [Ayuntamiento de Acultzingo, Plan Municipal de Desarrollo 2026-2029](https://transparencia.acultzingo.gob.mx/file/tvLJDiyFnEsTGRBA)

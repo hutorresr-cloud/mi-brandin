@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Acultzingo en 3D</title>
-<meta name="claude:search" content="Mapa tridimensional interactivo del municipio de Acultzingo, Veracruz. Se gira y acerca el relieve de las Cumbres, se toca una comunidad para ver sus datos del Censo 2020 y la ruta por camino desde la cabecera, y se recorren los sitios emblemáticos, la carretera federal y los ríos. Maqueta de montaña sobre fondo azul verdoso; mapa topográfico, atlas municipal.">
+<meta name="claude:search" content="Mapa tridimensional interactivo del municipio de Acultzingo, Veracruz. Se colorea cada comunidad por una carencia a la vez: agua, drenaje, escuela, salud o rezago social. Se gira y acerca el relieve, se toca una comunidad para ver sus datos del Censo 2020 y la ruta por camino desde la cabecera, y se recorren los sitios emblemáticos, la carretera federal y los ríos. Maqueta de montaña sobre fondo azul verdoso; mapa topográfico, atlas municipal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Sansita:wght@700&display=swap">
 <style>
 :root{color-scheme:light dark;--sky:light-dark(#0e5566,#08303b);--bg:light-dark(#fff,#071a21);--ink:light-dark(#0b2a33,#e8f3f5);--soft:light-dark(#e3f0f2,#103440);--mut:light-dark(#46626b,#a3bfc7);--hot:light-dark(#c8401f,#ff8a68);--link:light-dark(#0e5566,#8fd4e2)}
@@ -27,6 +27,9 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manip
 .capas>div{color-scheme:light;position:absolute;bottom:50px;left:0;width:250px;padding:8px 14px 14px;border-radius:10px;background:#fff;color:#0b2a33;box-shadow:0 6px 22px #04202a80;z-index:6}
 .capas label{display:flex;align-items:center;gap:10px;box-shadow:none;min-height:40px;font-weight:500}.capas input[type=checkbox]{width:20px;height:20px;accent-color:#c8401f;flex:none}
 .capas b{flex:none;width:26px;height:5px;border-radius:3px;margin-left:auto}.capas input[type=range]{width:100%;accent-color:#c8401f;height:32px}
+#ley{position:absolute;left:14px;bottom:70px;width:330px;max-width:calc(100% - 28px);background:#fff;color:#0b2a33;border-radius:8px;padding:9px 12px 10px;box-shadow:0 2px 8px #04202a59;font-size:15px;line-height:1.25;z-index:4}#ley b{display:block}#ley div{display:flex;margin-top:7px}#ley span{flex:1;border-top:11px solid var(--c);padding-top:3px;font-size:13px;white-space:nowrap}
+#ver{min-height:44px;border:0;border-radius:8px;background:#fff;color:#0b2a33;font-weight:700;padding:0 8px;box-shadow:0 2px 8px #04202a59;max-width:230px;font-size:16px}#eti .d i{border-color:#fff;outline:1.5px solid #0b2a33}
+.rk{display:grid;gap:2px;margin:12px 0 0;padding:0;list-style:none}.rk button{display:grid;grid-template-columns:1fr auto;gap:3px 10px;width:100%;min-height:44px;border:0;background:none;border-radius:6px;padding:6px 8px;text-align:left;line-height:1.2}.rk button:hover{background:var(--soft)}.rk span{color:var(--mut);white-space:nowrap}.rk u{grid-column:1/-1;height:9px;border-radius:5px;background:var(--soft)}.rk i{display:block;height:9px;border-radius:5px;background:var(--hot)}
 #coor{position:absolute;left:14px;bottom:70px;background:#fff;color:#0b2a33;border-radius:8px;padding:8px 12px;display:flex;gap:12px;align-items:center;box-shadow:0 2px 8px #04202a59;font-size:15px;z-index:5;max-width:calc(100% - 28px)}#coor button{min-height:40px;border:0;border-radius:6px;background:#e3f0f2;padding:0 12px;font-weight:700}
 #msg{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;font-size:19px}
 #pan{overflow:auto;padding:18px 20px 24px;overscroll-behavior:contain}
@@ -38,7 +41,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manip
 .b{display:grid;gap:9px;margin:10px 0}.b div{display:grid;grid-template-columns:1fr auto;gap:2px 10px}.b u{grid-column:1/-1;height:9px;border-radius:5px;background:var(--soft)}.b i{display:block;height:9px;border-radius:5px;background:var(--link)}
 .nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.nav button{min-height:44px;border:0;border-radius:8px;padding:0 14px;background:var(--soft);font-weight:700}
 .st{background:var(--soft);border-radius:8px;padding:9px 12px;font-size:15.5px}#pan a{color:var(--link)}
-@media(max-width:860px){.capas>div{max-height:calc(56dvh - 84px);overflow:auto}#coor{bottom:auto;top:62px;right:70px;max-width:none;justify-content:space-between}body{grid-template:minmax(0,56fr) minmax(0,44fr)/minmax(0,1fr)}#tit p{display:none}#tit{left:14px;top:12px}#pan{padding:14px 16px 24px}}
+@media(max-width:860px){.capas>div{max-height:calc(56dvh - 84px);overflow:auto}#ley{bottom:112px;font-size:14px;width:290px;padding:7px 10px}#coor{bottom:auto;top:62px;right:70px;max-width:none;justify-content:space-between}body{grid-template:minmax(0,56fr) minmax(0,44fr)/minmax(0,1fr)}#tit p{display:none}#tit{left:14px;top:12px}#pan{padding:14px 16px 24px}}
 @media(max-width:520px){#eti button{font-size:14px}#pie{left:8px;right:8px;gap:5px}#pie>button,.capas summary{padding:0 8px;font-size:15px}}
 </style></head><body>
 <section id="esc" aria-label="Mapa tridimensional">
@@ -46,6 +49,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manip
 <div id="eti"></div>
 <div id="tit"><h1>Acultzingo en 3D</h1><p>Arrastre para girar, acerque con la rueda o dos dedos y toque una comunidad.</p></div>
 <div class="ctl" id="cam"><button type="button" id="mas" aria-label="Acercar">+</button><button type="button" id="menos" aria-label="Alejar">−</button><button type="button" id="norte" aria-label="Orientar al norte"><svg id="aguja" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1l5 11H7z" fill="#c8401f"/><path d="M12 23l5-11H7z" fill="#46626b"/></svg></button></div>
+<div id="ley" hidden></div>
 <div id="coor" hidden><span id="cotx"></span><button type="button" id="copiar">Copiar</button></div>
 <div class="ctl" id="pie">
 <details class="capas"><summary>Capas</summary><div>
@@ -58,19 +62,29 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manip
 <label><input type="checkbox" id="l-lim" checked>Límite municipal<b style="background:#0b2a33"></b></label>
 <label for="exa" style="min-height:30px">Altura del relieve: <span id="exat">1.5 veces</span></label><input type="range" id="exa" min="1" max="3" step="0.5" value="1.5">
 </div></details>
+<select id="ver" aria-label="Colorear comunidades por"><option value="">Ver: población</option><option value="g">Rezago social</option><option value="agua">Sin agua entubada</option><option value="dren">Sin drenaje</option><option value="luz">Sin electricidad</option><option value="piso">Con piso de tierra</option><option value="esc">Jóvenes fuera de la escuela</option><option value="leer">No saben leer ni escribir</option><option value="salud">Sin afiliación a salud</option></select>
 <button type="button" id="planta" aria-pressed="false">Vista superior</button><button type="button" id="rec" aria-pressed="false">Recorrido</button><button type="button" id="todo">Ver todo</button>
 </div></section>
 <aside id="pan" tabindex="-1" aria-label="Información"></aside>
-<script src="lib/three.min.js"></script><script src="lib/OrbitControls.js"></script><script src="sitios.js"></script><script src="datos-mapa.js"></script>
+<script src="lib/three.min.js"></script><script src="lib/OrbitControls.js"></script><script src="sitios.js"></script><script src="datos-mapa.js"></script><script src="diagnostico.js"></script>
 <script>{
 const M=window.MAPA,S=window.SITIOS,$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const nf=n=>n.toLocaleString('es-MX'),[OE,SU,ES,NO]=M.b,AN=(ES-OE)*M.kx,LA=(NO-SU)*M.ky;
 const C=M.com.slice().sort((a,b)=>b.p-a.p);
 let sel=null,tab='com',cap={com:1,sit:1,f:1,c:1,v:0,rio:1,lim:1},ex=1.5,V=null;
+/* ---------- diagnóstico: una carencia a la vez ---------- */
+const DI={g:['Grado de rezago social','comunidades',''],agua:['Viviendas sin agua entubada','viviendas','no tienen agua entubada'],dren:['Viviendas sin drenaje','viviendas','no tienen drenaje'],luz:['Viviendas sin electricidad','viviendas','no tienen electricidad'],piso:['Viviendas con piso de tierra','viviendas','tienen piso de tierra'],esc:['Jóvenes de 15 a 17 años que no asisten a la escuela','jóvenes','no asisten a la escuela'],leer:['Personas de 15 años o más que no saben leer ni escribir','personas','no saben leer ni escribir'],salud:['Personas sin afiliación a servicios de salud','personas','no están afiliadas a servicios de salud']};
+const RA=['#ffe9c7','#fbb77a','#ee7a4a','#c13a33','#6d1036'],GR=['Bajo','Medio','Alto','Muy alto'],DG=window.DIAG;let ver='';
+const dv=c=>(DG.c[c.id]||{})[ver],col=c=>{const d=dv(c);if(!d)return'#9aa7ab';if(ver==='g')return RA[GR.indexOf(d)+1];const p=100*d[0]/d[1];return RA[p<10?0:p<25?1:p<50?2:p<75?3:4]};
+const por=d=>{const p=100*d[0]/d[1];return(p>0&&p<1?'menos de 1':Math.round(p))+' %'};
+function leyenda(){$('ley').hidden=!ver;if(!ver)return;const g=ver==='g',L=g?GR:['0 a 10 %','a 25','a 50','a 75','a 100'];$('ley').innerHTML=`<b>${DI[ver][0]}</b><div>${L.map((t,i)=>`<span style="--c:${RA[g?i+1:i]}">${t}</span>`).join('')}</div>`}
+function rango(){if(ver==='g'){const N=GR.map(k=>C.filter(c=>dv(c)===k));return`<h2>Rezago social</h2><p>Resume educación, salud, vivienda y servicios en un solo grado. En ${N[2].length+N[3].length} comunidades es alto o muy alto; ahí viven ${nf([...N[2],...N[3]].reduce((a,c)=>a+c.p,0))} personas.</p>`+[3,2,1,0].map(i=>`<h3>${GR[i]}: ${N[i].length} comunidades</h3><ul class="ls">${N[i].map(c=>`<li><button type="button" data-id="${c.id}">${esc(c.n)}<span>${nf(c.p)}</span></button></li>`).join('')}</ul>`).join('')+'<p class="mut">Grado calculado por localidad con el método y la base publicados por CONEVAL para 2020. A nivel municipal el grado es medio.</p>'}
+ const t=DG.t[ver],R=C.filter(c=>dv(c)&&dv(c)[0]).sort((a,b)=>dv(b)[0]-dv(a)[0]),mx=dv(R[0])[0];return`<h2>${DI[ver][0]}</h2><div class="k"><div><b>${nf(t[0])}</b><span>de ${nf(t[1])} ${DI[ver][1]} del municipio</span></div><div><b>${por(t)}</b><span>del total</span></div></div><p>Ordenadas por cantidad de ${DI[ver][1]}, no por porcentaje.</p><ul class="rk">${R.map(c=>`<li><button type="button" data-id="${c.id}"><strong>${esc(c.n)}</strong><span>${nf(dv(c)[0])} de ${nf(dv(c)[1])}</span><u><i style="width:${100*dv(c)[0]/mx}%"></i></u></button></li>`).join('')}</ul><p class="mut">Fuente: INEGI, Censo 2020, por localidad. La situación actual puede ser distinta; conviene comprobarla en cada comunidad.</p>`}
 /* ---------- panel ---------- */
 const pct=(n,v)=>v==null?'':`<div><span>${n}</span><b>${v} %</b><u><i style="width:${Math.min(100,v)}%"></i></u></div>`;
 const kf=(v,t)=>v==null?'':`<div><b>${v}</b><span>${t}</span></div>`;
 function lista(){
+ if(ver){$('pan').innerHTML=`<div class="nav"><button type="button" id="quita">Volver a población</button></div>`+rango();$('pan').scrollTop=0;return}
  $('pan').innerHTML=`<div class="tabs"><button type="button" id="t-com" aria-pressed="${tab==='com'}">Comunidades</button><button type="button" id="t-sit" aria-pressed="${tab==='sit'}">Sitios</button></div>`+
  (tab==='com'?`<label for="q">Buscar entre ${C.length} comunidades</label><input id="q" type="search" autocomplete="off" placeholder="Ej. Tecamalucan"><ul class="ls" id="ls"></ul><p class="mut">Habitantes según el Censo 2020 del INEGI. Suman 23,083; otras dos localidades muy pequeñas, con 17 habitantes, se publican sin ubicación.</p>`
  :`<ul class="ls">${S.map(s=>`<li><button type="button" data-id="${s.id}">${esc(s.n)}<span>${s.p==='aprox'?'aprox.':''}</span></button></li>`).join('')}</ul><h3>Por ubicar</h3><p class="mut">Documentados, pero sin coordenadas confiables. Si conoce el lugar, toque ese punto en el mapa y copie las coordenadas.</p>${window.PENDIENTES.map(p=>`<p><strong>${esc(p[0])}.</strong> ${esc(p[1])}</p>`).join('')}`)+
@@ -83,7 +97,7 @@ function ficha(o){
  if(o.t)h=`${v}<h2>${esc(o.n)}</h2><p>${esc(o.t)}</p>${o.q?`<p class="st"><strong>Ubicación aproximada.</strong> ${esc(o.q)}</p>`:''}<p class="mut">Altitud en el modelo: ${nf(Math.round(alt(o.x,o.y)))} m. ${o.y.toFixed(5)}, ${o.x.toFixed(5)}</p><p class="mut">Fuente: <a href="${esc(o.f[1])}">${esc(o.f[0])}</a></p>`;
  else{const li=o.li!=null&&o.p3?Math.round(100*o.li/o.p3):null,ed=o.n14!=null&&o.m60!=null;
   h=`${v}<h2>${esc(o.n)}</h2><div class="k">${kf(nf(o.p),'habitantes')}${kf(nf(o.alt)+' m','de altitud')}${kf(o.km!=null?o.km+' km':null,'por camino desde la cabecera')}${kf(o.v!=null?nf(o.v):null,'viviendas habitadas')}${kf(o.esc,'años de escolaridad promedio')}${kf(li==null?null:li+' %','habla lengua indígena (3 años o más)')}</div>`+
-  (o.v==null?'<p class="st">El INEGI reserva los demás datos por confidencialidad, al tener muy pocas viviendas.</p>':
+  (ver&&dv(o)?`<p class="st">${ver==='g'?`<strong>Rezago social ${dv(o).toLowerCase()}.</strong> Grado calculado con el método de CONEVAL, 2020.`:`<strong>${nf(dv(o)[0])} de ${nf(dv(o)[1])}</strong> ${DI[ver][1]} ${DI[ver][2]} (${por(dv(o))}).`}</p>`:'')+(o.v==null?'<p class="st">El INEGI reserva los demás datos por confidencialidad, al tener muy pocas viviendas.</p>':
   `<h3>Servicios en las viviendas</h3><div class="b">${pct('Electricidad',o.lu)}${pct('Agua entubada',o.ag)}${pct('Drenaje',o.dr)}${pct('Automóvil o camioneta',o.auto)}${pct('Internet',o.net)}</div>${ed?`<h3>Edades</h3><div class="b">${pct('Menores de 15 años',Math.round(100*o.n14/o.p))}${pct('De 60 años o más',Math.round(100*o.m60/o.p))}</div>`:''}${o.m!=null&&o.h!=null?`<p>${nf(o.m)} mujeres y ${nf(o.h)} hombres.</p>`:''}`)+
   (o.km!=null?'<p class="mut">La línea rosa es la ruta calculada sobre la cartografía abierta. No considera el estado del camino ni cierres.</p>':'')+
   `<p class="mut">Fuente: INEGI, Censo de Población y Vivienda 2020, principales resultados por localidad. ${o.y.toFixed(5)}, ${o.x.toFixed(5)}</p>`}
@@ -93,7 +107,9 @@ function elegir(id,mover=true){
  if(o){tab=o.t?'sit':'com';ficha(o);if(V){V.pinta();if(mover)V.ir(o)}}else{lista();if(V)V.pinta()}
  $('coor').hidden=true;if(V)V.pide()}
 $('pan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- if(b.dataset.id){elegir(b.dataset.id);$('volver').focus({preventScroll:true})}else if(b.id==='volver')elegir(null);else if(b.id==='t-com'||b.id==='t-sit'){const i=b.id;tab=i.slice(2);lista();$(i).focus()}});
+ if(b.dataset.id){elegir(b.dataset.id);$('volver').focus({preventScroll:true})}else if(b.id==='volver')elegir(null);else if(b.id==='quita'){$('ver').value='';cambia()}else if(b.id==='t-com'||b.id==='t-sit'){const i=b.id;tab=i.slice(2);lista();$(i).focus()}});
+function cambia(){ver=$('ver').value;leyenda();tab='com';if(ver&&!cap.com){cap.com=1;$('l-com').checked=true}elegir(null);if(V)V.tinte()}
+$('ver').onchange=cambia;
 /* ---------- relieve ---------- */
 const bin=atob(M.z),Z=new Int16Array(bin.length/2);for(let i=0;i<Z.length;i++)Z[i]=bin.charCodeAt(2*i)|bin.charCodeAt(2*i+1)<<8;
 function alt(lo,la){const x=Math.min(M.w-1.001,Math.max(0,(lo-OE)/(ES-OE)*(M.w-1))),y=Math.min(M.h-1.001,Math.max(0,(NO-la)/(NO-SU)*(M.h-1))),i=x|0,j=y|0,u=x-i,v=y-j,k=j*M.w+i;return(Z[k]*(1-u)+Z[k+1]*u)*(1-v)+(Z[k+M.w]*(1-u)+Z[k+M.w+1]*u)*v}
@@ -137,6 +153,7 @@ function iniciar(img){
  // etiquetas
  const et=[...S.map(s=>({o:s,s:1})),...C.map(c=>({o:c,s:0}))].map(q=>{const b=document.createElement('button');b.type='button';b.tabIndex=-1;b.className=q.s?'s':'';b.style.setProperty('--d',Math.round(9+Math.sqrt(q.o.p||0)*.16)+'px');b.innerHTML=`<i></i><span>${esc(q.o.n.replace(/ \(.*/,''))}</span>`;b.setAttribute('aria-label',q.o.n);b.addEventListener('click',()=>elegir(q.o.id));$('eti').append(b);q.b=b;q.pr=q.s?(q.o.id==='palacio'?150:900):q.o.p;q.w=b.lastChild.offsetWidth+4;return q}).sort((a,b)=>b.pr-a.pr);
  document.fonts?.ready.then(()=>{et.forEach(q=>{const c=q.b.className;q.b.className=q.s?'s':'';q.b.style.display='';q.w=q.b.lastChild.offsetWidth+4;q.b.className=c});pide()});
+ function tinte(){for(const q of et)if(!q.s){q.b.firstChild.style.background=ver?col(q.o):'';q.b.lastChild.textContent=q.o.n.replace(/ \(.*/,'')+(ver&&ver!=='g'&&dv(q.o)?' '+por(dv(q.o)):'');q.b.style.display='';q.b.classList.remove('no');q.w=q.b.lastChild.offsetWidth+4;q.pr=ver&&ver!=='g'&&dv(q.o)?1000+dv(q.o)[0]:q.o.p}et.sort((a,b)=>b.pr-a.pr);pide()}
  const v=new T.Vector3(),pt=(x,m=0)=>new T.Vector3(X(x.x),Y(alt(x.x,x.y)+m),ZZ(x.y));
  function tapa(p){for(let i=1;i<56;i++){const t=(i/56)**1.6*.98,x=p.x+(cam.position.x-p.x)*t,z=p.z+(cam.position.z-p.z)*t,y=p.y+(cam.position.y-p.y)*t+.04;if(Math.abs(x)>AN/2||Math.abs(z)>LA/2)return false;if(Y(alt(LO(x),LT(z)))>y)return true}return false}
  function etiquetas(w,h){
@@ -148,7 +165,7 @@ function iniciar(img){
    const d=q.s?19:Math.round(9+Math.sqrt(q.o.p||0)*.16),pto=[x-d/2,y-d/2,x+d/2,y+d/2];
    if(!on&&ch(pto)){q.b.style.display='none';continue}
    const c=[x-d/2,y-10,x+d/2+5+q.w+(on?16:0),y+10],no=!on&&(ch(c)||c[2]>w);oc.push(no?pto:c);
-   q.b.style.display='';q.b.className=(q.s?'s':'')+(on?' on':'')+(no?' no':'');q.b.style.transform=`translate(${(x-d/2).toFixed(1)}px,${y.toFixed(1)}px) translateY(-50%)`}}
+   q.b.style.display='';q.b.className=(q.s?'s':ver?'d':'')+(on?' on':'')+(no?' no':'');q.b.style.transform=`translate(${(x-d/2).toFixed(1)}px,${y.toFixed(1)}px) translateY(-50%)`}}
  // cámara
  let pend=false,an=null,viaje=null;r.domElement.addEventListener('pointerdown',()=>document.querySelector('#tit p').hidden=true,{once:true});function pide(){if(!pend){pend=true;requestAnimationFrame(cuadro)}}
  function cuadro(t){pend=false;const w=e.clientWidth,h=e.clientHeight;
@@ -186,6 +203,6 @@ function iniciar(img){
  r.domElement.addEventListener('wheel',()=>para(),{passive:true});o.addEventListener('change',pide);o.addEventListener('start',()=>planta(false));
  let pri=true;const ro=new ResizeObserver(()=>{const w=e.clientWidth,h=e.clientHeight;if(!w||!h)return;r.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix();if(pri){pri=false;const[a,b]=vista();cam.position.copy(a);o.target.copy(b)}pide()});ro.observe(e);
  r.domElement.addEventListener('webglcontextrestored',pinta);
- V={pinta,ir,pide,para,cam,o};window.VISTA=V;pinta();$('msg').hidden=true}
+ V={tinte,pinta,ir,pide,para,cam,o};window.VISTA=V;pinta();$('msg').hidden=true}
 const im=new Image();im.onload=()=>iniciar(im);im.onerror=()=>$('msg').textContent='No se pudo cargar el relieve.';im.src=M.img;
 }</script></body></html>

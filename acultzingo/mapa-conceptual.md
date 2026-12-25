@@ -37,6 +37,7 @@ mindmap
       Pobreza
       Marginación
       Vivienda y servicios
+      Agua y drenaje por comunidad
       Educación
       Conectividad
       Carencias sociales
@@ -47,6 +48,8 @@ mindmap
       Presidencias municipales
       Distritos electorales
       Finanzas públicas
+      Fondo de infraestructura social
+      Plan Municipal 2026-2029
     Economía
       Agricultura
       Ganadería y avicultura
