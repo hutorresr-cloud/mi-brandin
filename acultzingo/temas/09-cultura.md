@@ -4,10 +4,11 @@ Fe, fiesta y arquitectura del siglo XVI.
 
 ## Iglesia de San Juan Bautista
 
-Sus antecedentes de construcción son del siglo XVI y conserva una fecha inscrita con caracteres jeroglíficos indígenas. El INAH consolidó grietas entre la torre campanario y la nave principal, reparó el arco de acceso y repuso aplanados desprendidos, dentro de los trabajos posteriores a los sismos.
+Se atribuye su origen al siglo XVI. En la portada hay relieves de un conejo, trece flores, una caña y una flor, que el arqueólogo Alfonso Caso interpretó como los años 1570 y 1571. El INAH consolidó grietas entre la torre y la nave y reparó el arco de acceso, en los trabajos posteriores a los sismos.
 
+- **1570 y 1571**: fechas en glifos de la portada
 
-*Varias fuentes coinciden.* Fuentes: [Ayuntamiento de Acultzingo, Nuestra historia](https://acultzingo.gob.mx/historia/); [INEGI, Compendio de información geográfica municipal 2010, clave 30006](https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30006.pdf); [Secretaría de Cultura, avances del INAH en Veracruz tras los sismos](https://restauracionpatrimonio.cultura.gob.mx/blog/detalle/avanzan-labores-del-INAH-en-veracruz-para-la-recuperacion-del-patrimonio-cultural)
+*Varias fuentes coinciden.* Fuentes: [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo); [Ayuntamiento de Acultzingo, Nuestra historia](https://acultzingo.gob.mx/historia/); [Secretaría de Cultura, avances del INAH en Veracruz tras los sismos](https://restauracionpatrimonio.cultura.gob.mx/blog/detalle/avanzan-labores-del-INAH-en-veracruz-para-la-recuperacion-del-patrimonio-cultural); [INAH, Anales: artículo sobre la iglesia de San Juan Bautista](https://revistas.inah.gob.mx/index.php/anales/article/view/7128/7971)
 
 ## Señor de la Expiración
 
@@ -17,13 +18,17 @@ Es la fiesta principal y se celebra el último domingo de julio, con misas, proc
 
 *Varias fuentes coinciden.* Fuentes: [Universidad Veracruzana, Diccionario enciclopédico veracruzano: Acultzingo](https://diccionariover.uv.mx/egvadmin/bin/view/enciclopedia/Acultzingo); [Secretaría de Cultura, Sistema de Información Cultural: Fiesta del Señor de la Expiración](https://sic.cultura.gob.mx/ficha.php?table=festividad&table_id=201); [El Buen Tono, fiesta del Señor de la Expiración 2026](https://www.elbuentono.com.mx/fervor-y-tradiciones-unen-a-acultzingo-celebran-al-senor-de-la-expiracion/)
 
-## San Juan Bautista
+## Calendario de fiestas
 
-La parroquia celebra a su santo patrono el 24 de junio.
+El calendario local combina devoción y memoria histórica.
 
-- **24 jun**: fiesta patronal
+- 28 de abril: Batalla de las Cumbres
+- 24 de junio: San Juan Bautista, santo patrono
+- Último domingo de julio: Señor de la Expiración
+- Tercer domingo de octubre: Día del excursionista, en Tecamalucan
+- 11 y 12 de diciembre: Virgen de Guadalupe, en La Ermita
 
-*Una sola fuente; por confirmar.* Fuentes: [Horario de Misa, parroquia San Juan Bautista](https://horariodemisa.com.mx/veracruz/acultzingo/parroquia-san-juan-bautista-acultzingo/)
+*Varias fuentes coinciden.* Fuentes: [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo); [Horario de Misa, parroquia San Juan Bautista](https://horariodemisa.com.mx/veracruz/acultzingo/parroquia-san-juan-bautista-acultzingo/)
 
 ## La Ermita de las Cumbres
 
@@ -36,7 +41,14 @@ Cada 11 y 12 de diciembre, miles de peregrinos suben a pie, en bicicleta o en mo
 
 ## Gastronomía
 
-El sitio del municipio señala el mole poblano y la barbacoa como platillos típicos.
+El sitio del municipio y el compendio del INEGI señalan el mole poblano y la barbacoa como platillos típicos.
 
 
-*Una sola fuente; por confirmar.* Fuentes: [Ayuntamiento de Acultzingo, Nuestra historia](https://acultzingo.gob.mx/historia/)
+*Varias fuentes coinciden.* Fuentes: [Ayuntamiento de Acultzingo, Nuestra historia](https://acultzingo.gob.mx/historia/); [INEGI, Compendio de información geográfica municipal 2010, clave 30006](https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30006.pdf)
+
+## Artesanías y música
+
+El compendio del INEGI, con datos de la Enciclopedia de los Municipios, registra la alfarería y el tejido de lana en telares de cintura, con el que se elaboran estambres, mangas y cobijas. En la música destacan los conjuntos de viento.
+
+
+*Una sola fuente; por confirmar.* Fuentes: [INEGI, Compendio de información geográfica municipal 2010, clave 30006](https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30006.pdf)

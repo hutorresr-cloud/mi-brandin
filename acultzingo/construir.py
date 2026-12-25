@@ -2,7 +2,7 @@
 import json, pathlib
 R = pathlib.Path(__file__).parent
 D = json.loads((R/"datos/acultzingo.json").read_text(encoding="utf-8"))
-E = {"coincide": "Varias fuentes coinciden", "una": "Una sola fuente; por confirmar", "difiere": "Las fuentes difieren", "antiguo": "Dato histórico; falta actualizar"}
+E = {"coincide": "Varias fuentes coinciden", "una": "Una sola fuente; por confirmar", "difiere": "Las fuentes difieren", "oficial": "Dato oficial cotejado con el documento original", "antiguo": "Dato histórico; falta actualizar"}
 F, usadas = D["fuentes"], set()
 mm = ["```mermaid", "mindmap", "  root((Acultzingo))"]
 for i, t in enumerate(D["temas"], 1):
@@ -14,6 +14,7 @@ for i, t in enumerate(D["temas"], 1):
         o += [f"- **{a}**: {b}" for a, b in c.get("k", [])]
         o += [f"- {a}: **{v}**" for a, _, v in c.get("b", [])]
         o += [f"- {a}: {b}" for a, b in c.get("l", [])]
+        o += [f"\n![{b}](../herramienta/img/{a}.png)" for a, b in c.get("m", [])]
         if c.get("nota"): o += ["", c["nota"]]
         o += ["", f"*{E[c['e']]}.* Fuentes: " + "; ".join(f"[{F[f][0]}]({F[f][1]})" for f in c["f"]), ""]
         usadas |= set(c["f"])

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mapa de Acultzingo</title>
-<meta name="claude:search" content="Mapa conceptual interactivo del municipio de Acultzingo, Veracruz. Se toca un tema (territorio, historia, población, gobierno, cultura y otros) para desplegar sus conceptos, y cada concepto abre una explicación con cifras, gráficas y fuentes. Incluye buscador e índice. Fondo de montañas en azul verdoso con acentos coral; mapa mental, enciclopedia municipal.">
+<meta name="claude:search" content="Mapa conceptual interactivo del municipio de Acultzingo, Veracruz. Se toca un tema (territorio, historia, población, gobierno, cultura y otros) para desplegar sus conceptos, y cada concepto abre una explicación con cifras, gráficas, mapas del INEGI y fuentes. Incluye buscador e índice. Fondo de montañas en azul verdoso con acentos coral; mapa mental, enciclopedia municipal.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Sansita:wght@700&display=swap">
 <style>
 :root{color-scheme:light dark;--sky:light-dark(#0e5566,#08303b);--m1:light-dark(#1b6b7c,#0d3f4c);--m2:light-dark(#0b4656,#072833);--m3:light-dark(#073542,#051d26);--bg:light-dark(#fff,#071a21);--ink:light-dark(#0b2a33,#e8f3f5);--soft:light-dark(#e3f0f2,#103440);--mut:light-dark(#46626b,#a3bfc7);--hot:light-dark(#c8401f,#ff8a68);--link:light-dark(#0e5566,#8fd4e2)}
@@ -31,6 +31,7 @@ main{position:relative;display:grid;gap:20px;padding-block:8px 32px}
 .k{display:flex;flex-wrap:wrap;gap:12px 28px;margin:16px 0}.k b{display:block;font:700 30px/1.05 Sansita,Georgia,serif;color:var(--hot)}.k span{font-size:15px;color:var(--mut)}
 .b{display:grid;gap:9px;margin:16px 0}.b div{display:grid;grid-template-columns:1fr auto;gap:2px 10px}.b i{grid-column:1/-1;height:10px;border-radius:0 5px 5px 0;background:var(--link)}.b b{font-variant-numeric:tabular-nums}
 dl{margin:16px 0;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:6px 18px}dt{font-weight:700;max-width:16ch}dd{margin:0}
+figure{margin:18px 0}.z{display:block;width:100%;padding:0;border:0;border-radius:8px;overflow:auto;background:#dfeadf}.z img{display:block;width:100%;height:auto}.z.on img{width:1200px;max-width:none}figcaption{font-size:15px;color:var(--mut);margin-top:6px}
 .st{background:var(--soft);border-radius:8px;padding:9px 12px;font-size:15.5px}
 .src{font-size:15px;margin:14px 0 0;padding:0;list-style:none}.src li{margin:5px 0}.src a,footer a{color:var(--link);overflow-wrap:anywhere}
 .nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.nav button{min-height:44px;border:0;border-radius:8px;padding:0 16px;background:var(--soft);font-weight:700}.nav .go{background:#c8401f;color:#fff}
@@ -49,11 +50,11 @@ footer{background:var(--soft);padding-block:24px}footer p{max-width:75ch;margin:
 <main><nav id="map" aria-label="Mapa conceptual"></nav><article id="card" aria-live="polite" tabindex="-1"></article></main>
 </div>
 <section class="idx"><h2>Todos los temas</h2><div id="all"></div></section>
-<footer><p>Información reunida al <span id="corte"></span>. Primera versión para revisión: los datos se tomaron de extractos de las fuentes citadas y están por cotejarse con los documentos originales.</p></footer>
+<footer><p>Información reunida al <span id="corte"></span>. Versión para revisión. Los datos marcados como oficiales se cotejaron con el documento original; los demás indican su grado de respaldo.</p></footer>
 <script>{
 const D=/*DATOS*/;
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const E={coincide:'Varias fuentes coinciden en lo esencial.',una:'Dato sustentado en una sola fuente o en fuentes no independientes. Conviene confirmarlo.',difiere:'Las fuentes difieren. Se muestran las versiones encontradas.',antiguo:'Dato histórico. Falta incorporar una medición reciente.'};
+const E={coincide:'Varias fuentes coinciden en lo esencial.',una:'Dato sustentado en una sola fuente o en fuentes no independientes. Conviene confirmarlo.',difiere:'Las fuentes difieren. Se muestran las versiones encontradas.',oficial:'Dato oficial, cotejado con el documento original.',antiguo:'Dato histórico. Falta incorporar una medición reciente.'};
 let T=null,C=null,drawn='';
 const btn=(h,l,c='')=>`<button type="button" data-h="${h}" class="${c}">${esc(l)}</button>`;
 function map(){
@@ -76,10 +77,11 @@ function card(){
   +(C.b?`<div class="b">${C.b.map(k=>`<div><span>${esc(k[0])}</span><b>${esc(k[2])}</b><i style="width:${+k[1]}%"></i></div>`).join('')}</div>`:'')
   +(C.nota?`<p>${esc(C.nota)}</p>`:'')
   +(C.l?`<dl>${C.l.map(k=>`<dt>${esc(k[0])}</dt><dd>${esc(k[1])}</dd>`).join('')}</dl>`:'')
+  +(C.m?C.m.map(k=>`<figure><button type="button" class="z" aria-label="Ampliar o reducir mapa: ${esc(k[1])}"><img src="img/${esc(k[0])}.png" width="1500" height="1000" alt="Mapa del INEGI: ${esc(k[1])}"></button><figcaption>${esc(k[1])}. INEGI, 2010. Toque para ampliar.</figcaption></figure>`).join(''):'')
   +`<p class="st">${E[C.e]}</p><ul class="src" aria-label="Fuentes">${C.f.map(f=>`<li><a href="${esc(D.fuentes[f][1])}" target="_blank" rel="noopener">${esc(D.fuentes[f][0])}</a></li>`).join('')}</ul>`
   +`<div class="nav">${nx?btn(T.id+'-'+nx.id,'Siguiente: '+nx.n,'go'):btn('inicio','Elegir otro tema','go')}</div>`}
  else if(T)h=`<h2>${esc(T.n)}</h2><p>${esc(T.r)}</p><div class="nav">${T.c.map(c=>btn(T.id+'-'+c.id,c.n)).join('')}</div>`;
- else h=`<h2>El paso entre el Golfo y el Altiplano</h2><p>Municipio serrano de Veracruz, en el límite con Puebla. Por sus Cumbres han pasado ejércitos, comerciantes y peregrinos.</p><div class="k"><div><b>23,100</b><span>habitantes, 2020</span></div><div><b>167 km²</b><span>de superficie</span></div><div><b>1862</b><span>batalla de las Cumbres</span></div></div><div class="nav">${btn('historia','Empezar por la historia','go')}</div>`;
+ else h=`<h2>El paso entre el Golfo y el Altiplano</h2><p>Municipio serrano de Veracruz, en el límite con Puebla. Por sus Cumbres han pasado ejércitos, comerciantes y peregrinos.</p><div class="k"><div><b>23,100</b><span>habitantes, 2020</span></div><div><b>167.9 km²</b><span>de superficie</span></div><div><b>1862</b><span>batalla de las Cumbres</span></div></div><div class="nav">${btn('historia','Empezar por la historia','go')}</div>`;
  $('card').innerHTML=h;$('card').scrollTop=0}
 function route(user){
  const p=location.hash.slice(1).split('-');T=D.temas.find(t=>t.id===p[0])||null;C=T&&T.c.find(c=>c.id===p[1])||null;
@@ -90,7 +92,7 @@ const all=D.temas.flatMap(t=>t.c.map(c=>({h:t.id+'-'+c.id,n:c.n,t:t.n,s:norm([t.
 function hits(){const q=norm($('q').value.trim());$('hits').innerHTML=q.length<2?'':(all.filter(a=>q.split(/\s+/).every(w=>a.s.includes(w))).slice(0,8).map(a=>`<li><button type="button" data-h="${a.h}">${esc(a.n)}<small>${esc(a.t)}</small></button></li>`).join('')||'<li style="padding:10px">Sin resultados. Pruebe con otra palabra.</li>')}
 $('all').innerHTML=D.temas.map(t=>`<div><h3>${esc(t.n)}</h3>${t.c.map(c=>btn(t.id+'-'+c.id,c.n)).join('')}</div>`).join('');
 $('corte').textContent=D.corte;
-document.addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b){const h=b.dataset.h;$('q').value='';hits();if(location.hash.slice(1)===h)route(true);else location.hash=h}else if(!e.target.closest('.find'))$('hits').innerHTML=''});
+document.addEventListener('click',e=>{const z=e.target.closest('.z');if(z)z.classList.toggle('on');const b=e.target.closest('[data-h]');if(b){const h=b.dataset.h;$('q').value='';hits();if(location.hash.slice(1)===h)route(true);else location.hash=h}else if(!e.target.closest('.find'))$('hits').innerHTML=''});
 $('q').addEventListener('input',hits);$('q').addEventListener('focus',hits);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')$('hits').innerHTML=''});
 addEventListener('hashchange',()=>route(true));

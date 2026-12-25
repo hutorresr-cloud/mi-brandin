@@ -14,17 +14,18 @@ Un estudio botánico de la región Acultzingo-Maltrata identificó siete asociac
 
 ## Bosque templado
 
-Se reportan pino colorado, ayacahuite, encino, oyamel, cedro y fresno. El pino y el encino destacan por el valor de su madera.
+El bosque cubre el 49.03 % del municipio. Se reportan pino colorado, ayacahuite, encino, oyamel, cedro y fresno.
 
+- **49.03 %**: del territorio es bosque
 
-*Una sola fuente; por confirmar.* Fuentes: [NotiGrillo, Acultzingo Veracruz: historia (blog)](http://notigrillo.blogspot.com/2016/09/acultzingo-veracruz-historia.html)
+*Varias fuentes coinciden.* Fuentes: [INEGI, Compendio de información geográfica municipal 2010, clave 30006](https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30006.pdf); [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo); [NotiGrillo, Acultzingo Veracruz: historia (blog)](http://notigrillo.blogspot.com/2016/09/acultzingo-veracruz-historia.html)
 
 ## Fauna
 
 Las reseñas municipales mencionan conejos, mapaches, zorrillos, tejones, tuzas, aves y reptiles. Es una lista general; aún falta localizar un inventario científico propio del municipio.
 
 
-*Una sola fuente; por confirmar.* Fuentes: [NotiGrillo, Acultzingo Veracruz: historia (blog)](http://notigrillo.blogspot.com/2016/09/acultzingo-veracruz-historia.html)
+*Una sola fuente; por confirmar.* Fuentes: [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo); [NotiGrillo, Acultzingo Veracruz: historia (blog)](http://notigrillo.blogspot.com/2016/09/acultzingo-veracruz-historia.html)
 
 ## Vegetación por altitud
 

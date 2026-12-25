@@ -4,10 +4,12 @@ Una carretera de montaña legendaria en una región con sismicidad propia.
 
 ## Carretera federal 150
 
-Une Orizaba con Tehuacán a través de las Cumbres. En las curvas más cerradas, flechas pintadas indican cambiar de carril para que los vehículos largos dispongan de mayor radio de giro. A esta maniobra se le llama «vuelta inglesa».
+Une Orizaba con Tehuacán a través de las Cumbres. En las curvas más cerradas, flechas pintadas indican cambiar de carril para que los vehículos largos dispongan de mayor radio de giro: la llamada «vuelta inglesa». El municipio cuenta con 35.5 km de caminos, de los cuales 22.8 son de red federal.
 
+- **35.5 km**: red carretera, 2019
+- **22.8 km**: red federal
 
-*Varias fuentes coinciden.* Fuentes: [Dangerous Roads, Cumbres de Acultzingo](https://www.dangerousroads.org/north-america/mexico/11206-cumbres-de-acultzingo,-recommended-for-drivers-with-strong-nerves.html); [Xataka México, curvas con cambio de carril](https://www.xataka.com.mx/automovil/carreteras-peligrosas-mexico-obliga-a-autos-a-tomar-curvas-carril-izquierdo-para-evitar-accidentes-esta-razon)
+*Varias fuentes coinciden.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf); [Xataka México, curvas con cambio de carril](https://www.xataka.com.mx/automovil/carreteras-peligrosas-mexico-obliga-a-autos-a-tomar-curvas-carril-izquierdo-para-evitar-accidentes-esta-razon); [Dangerous Roads, Cumbres de Acultzingo](https://www.dangerousroads.org/north-america/mexico/11206-cumbres-de-acultzingo,-recommended-for-drivers-with-strong-nerves.html)
 
 ## Accidentes viales
 
@@ -28,7 +30,7 @@ El 28 de agosto de 1973, un sismo de magnitud entre 7.0 y 7.3 afectó la región
 
 ## Sismicidad local
 
-Los atlas de riesgo de la región señalan la zona Acultzingo-Maltrata como área epicentral de sismos fuertes y registran uno en 1937. Para diseño estructural, este antecedente no sustituye el espectro de sitio que corresponda.
+Los atlas de riesgo de la región señalan la zona Acultzingo-Maltrata como área epicentral de sismos fuertes y registran uno en 1937. El mapa geológico del INEGI representa además fallas o fracturas en la zona. Para diseño estructural se requiere el espectro del sitio.
 
 
-*Una sola fuente; por confirmar.* Fuentes: [Atlas de Riesgos Naturales de Río Blanco, Veracruz (2011)](http://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_30138_AR_RIO_BLANCO.pdf); [Atlas de Riesgos de Ixhuacán de los Reyes (2011)](http://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_30079_AR_IXHUACAN_REYES.pdf)
+*Una sola fuente; por confirmar.* Fuentes: [Atlas de Riesgos Naturales de Río Blanco, Veracruz (2011)](http://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_30138_AR_RIO_BLANCO.pdf); [Atlas de Riesgos de Ixhuacán de los Reyes (2011)](http://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_30079_AR_IXHUACAN_REYES.pdf); [INEGI, Compendio de información geográfica municipal 2010, clave 30006](https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30006.pdf)

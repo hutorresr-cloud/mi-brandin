@@ -8,10 +8,13 @@ mindmap
       Colindancias
       Superficie y altitud
       Relieve
+      Geología y suelos
+      Uso del suelo
     Clima y agua
       Temperatura y lluvia
       Río Blanco y arroyos
       Neblina
+      Tipos de clima
     Naturaleza
       Matorral semiárido
       Bosque templado
@@ -22,8 +25,9 @@ mindmap
       Orígenes y Colonia
       Independencia, 1812
       Batalla de las Cumbres, 1862
-      Tecamalucan y Barranca Seca
+      Haciendas y Barranca Seca
       Formación del municipio
+      Camino Real
     Población
       Habitantes
       Grupos de edad
@@ -32,24 +36,29 @@ mindmap
     Condiciones de vida
       Pobreza
       Marginación
-      Servicios básicos y salud
+      Vivienda y servicios
       Educación
       Conectividad
+      Carencias sociales
+      Salud
     Gobierno y política
       Administración actual
       Integración del ayuntamiento
       Presidencias municipales
       Distritos electorales
+      Finanzas públicas
     Economía
       Agricultura
-      Ganadería y frutales
+      Ganadería y avicultura
       Empleo
+      Negocios
     Cultura y patrimonio
       Iglesia de San Juan Bautista
       Señor de la Expiración
-      San Juan Bautista
+      Calendario de fiestas
       La Ermita de las Cumbres
       Gastronomía
+      Artesanías y música
     Caminos y riesgos
       Carretera federal 150
       Accidentes viales

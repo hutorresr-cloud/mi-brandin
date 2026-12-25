@@ -13,7 +13,7 @@ Daniel González Amaro, del Partido del Trabajo (PT), ocupa la presidencia munic
 
 ## Integración del ayuntamiento
 
-El ayuntamiento se compone de una presidencia municipal, una sindicatura y una regiduría única. Los cargos duran cuatro años, sin reelección para el periodo inmediato.
+El ayuntamiento se compone de una presidencia municipal, una sindicatura y una regiduría única, con periodo de cuatro años. El territorio se organiza en 7 agencias municipales, 7 subagencias y 12 jueces auxiliares.
 
 - **3**: integrantes del cabildo
 
@@ -40,8 +40,21 @@ Relación de quienes han ocupado el cargo desde 1988.
 
 ## Distritos electorales
 
-A nivel federal pertenece al distrito 18, con cabecera en Zongolica: un distrito indígena de 25 municipios según la distritación de 2023. A nivel local, las fuentes disponibles son antiguas y se contradicen: INAFED indica el XIV de Orizaba y el ORFIS, en 2012, el XVIII de Zongolica.
+A nivel federal pertenece al distrito 18, con cabecera en Zongolica, un distrito indígena de 25 municipios según la distritación de 2023. A nivel local, el cuadernillo estatal de 2021 lo ubica en el distrito 21, con cabecera en Camerino Z. Mendoza. Falta confirmar si este último sigue vigente.
 
 - **18**: distrito federal, Zongolica
+- **21**: distrito local, Camerino Z. Mendoza
 
-*Las fuentes difieren.* Fuentes: [Al Calor Político, nueva distritación electoral de Veracruz (2023)](https://www.alcalorpolitico.com/informacion/establecen-nueva-distritacion-electoral-para-el-estado-de-veracruz-381171.html); [INAFED, Enciclopedia de los Municipios: Acultzingo](http://www.inafed.gob.mx/work/enciclopedia/EMM30veracruz/municipios/30006a.html); [ORFIS Veracruz, Fiscalización de la Cuenta Pública 2012: Acultzingo](https://www.orfis.gob.mx/CuentasPublicas/informe2012/TomoV/Volumen%201/006ACULTZINGO.pdf)
+*Varias fuentes coinciden.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf); [Al Calor Político, nueva distritación electoral de Veracruz (2023)](https://www.alcalorpolitico.com/informacion/establecen-nueva-distritacion-electoral-para-el-estado-de-veracruz-381171.html); [Wikipedia, Municipio de Acultzingo](https://es.wikipedia.org/wiki/Municipio_de_Acultzingo)
+
+## Finanzas públicas
+
+La Ley de Ingresos 2020 estimó 73.9 millones de pesos. Más de dos tercios eran aportaciones federales y estatales; los impuestos propios sumaban cerca de un millón.
+
+- Aportaciones: **50.6 mdp**
+- Participaciones: **18.5 mdp**
+- Impuestos: **1.0 mdp**
+
+En 2019 se destinaron 36.8 millones a inversión pública, el 52 % del gasto.
+
+*Dato oficial cotejado con el documento original.* Fuentes: [SEFIPLAN Veracruz, Cuadernillo Municipal 2021: Acultzingo](https://ceieg.veracruz.gob.mx/wp-content/uploads/sites/21/2021/06/ACULTZINGO_2021.pdf)
