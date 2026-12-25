@@ -5,3 +5,5 @@
 - `temas/`: una ficha por tema, con sus fuentes.
 - `fuentes/`: registro de fuentes, pendientes, PDF e imágenes.
 - `datos/acultzingo.json`: única base que se edita. Después se ejecuta `python3 construir.py`.
+
+- `mapa3d/`: mapa tridimensional con comunidades, sitios y caminos (abra `index.html`).
